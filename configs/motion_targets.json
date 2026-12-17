@@ -1,0 +1,56 @@
+{
+  "spatial_head": {
+    "contract_id": "52a70f09a7766107b90da149438e5246d2bcc221a27d817a3868b228f06cc234",
+    "pose_mean": [
+      0.01364594604820013,
+      0.0205767173320055,
+      -0.01413591019809246,
+      -0.005243747495114803,
+      -0.0036833921913057566,
+      0.010998793877661228
+    ],
+    "pose_std": [
+      0.058468107134103775,
+      0.08542570471763611,
+      0.08409622311592102,
+      0.08068958669900894,
+      0.10031840205192566,
+      0.1550462692975998
+    ],
+    "pose_definition": "world translation difference; log(R_current^-1 R_future), current rotation vector input"
+  },
+  "effect_head": {
+    "contract_id": "7c583d3c5b2fd06df27887f626e92be331b3966261c01b34c77aba6b7ece11b6",
+    "pose_mean": [
+      0.01364594604820013,
+      0.0205767173320055,
+      -0.01413591019809246,
+      0.0012057453859597445,
+      0.006434503942728043,
+      -0.011076663620769978
+    ],
+    "pose_std": [
+      0.058468107134103775,
+      0.08542570471763611,
+      0.08409622311592102,
+      0.07810913771390915,
+      0.09844496101140976,
+      0.15753723680973053
+    ],
+    "pose_definition": "world translation difference; log(R_future R_current^-1) expressed in world frame"
+  },
+  "gripper": {
+    "contract_id": "35112dc2f2d2848539fa35a72cb6fd745cac960d89c42553fb527d2a50915c6e",
+    "width_definition": "q_left - q_right, metres; normalized by 0.08"
+  },
+  "offsets": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ]
+}

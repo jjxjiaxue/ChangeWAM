@@ -1,0 +1,47 @@
+{
+  "checkpoint_id": "changewam-libero",
+  "strict_load": {
+    "strict": true,
+    "initialized_tensors": 0,
+    "components": {
+      "mot": 1717,
+      "proprio_encoder": 2,
+      "trace_proj": 4,
+      "align_repr_proj": 4
+    }
+  },
+  "action_seed_comparisons": {
+    "42": {
+      "identical": true,
+      "maximum_absolute_error": 0.0
+    },
+    "123": {
+      "identical": true,
+      "maximum_absolute_error": 0.0
+    }
+  },
+  "loss_differences": {
+    "loss_video": 0.0,
+    "loss_action": 0.0,
+    "loss_delta_video": 0.0,
+    "loss_delta_depth": 0.0,
+    "loss_current_pi3x": 0.0,
+    "loss_delta_eef_pose": 0.0,
+    "loss_delta_action_aux": 0.0,
+    "loss_action_effect_pose": 0.0,
+    "loss_visual_effect_pose": 0.0,
+    "loss_action_effect_gripper": 0.0,
+    "loss_visual_effect_gripper": 0.0,
+    "loss_effect_alignment": 0.0,
+    "loss_trace": 0.0,
+    "loss_trace_dest": 0.0,
+    "loss_trace_motion": 0.0
+  },
+  "all_actions_identical": true,
+  "all_15_losses_identical": true,
+  "all_learned_gates_identical": true,
+  "scope": "Full-size model, one fixed LIBERO sample, action seeds42/123 and fixed training noise; not a repeated full benchmark.",
+  "device": "A800 80GB",
+  "torch": "2.10.0+cu128",
+  "peak_gpu_allocated_gib": 12.721271991729736
+}

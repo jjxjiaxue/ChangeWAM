@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "suite": "libero_spatial",
+  "case": 0,
+  "episodes": 1,
+  "successes": 1,
+  "steps": 91,
+  "identity": {
+    "checkpoint_id": "changewam-libero",
+    "protocol": "H32/R10/denoise10/seed42/warmup30"
+  },
+  "scope": "One complete simulator rollout using the released code and exported weights; not a full benchmark repeat."
+}

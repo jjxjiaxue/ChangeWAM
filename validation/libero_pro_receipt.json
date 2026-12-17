@@ -1,0 +1,53 @@
+{
+  "checkpoint_id": "changewam-libero",
+  "benchmark": "LIBERO-Pro",
+  "scope": "Four categories evaluated before checkpoint export",
+  "excluded_categories": [
+    "Environment"
+  ],
+  "task_variants": 160,
+  "trials_per_variant": 50,
+  "trials": 8000,
+  "successes": 4128,
+  "success_rate_percent": 51.6,
+  "categories": {
+    "Object": {
+      "successes": 1693,
+      "trials": 2000,
+      "success_rate_percent": 84.65
+    },
+    "Position": {
+      "successes": 44,
+      "trials": 2000,
+      "success_rate_percent": 2.2
+    },
+    "Semantic": {
+      "successes": 1930,
+      "trials": 2000,
+      "success_rate_percent": 96.5
+    },
+    "Task": {
+      "successes": 461,
+      "trials": 2000,
+      "success_rate_percent": 23.05
+    }
+  },
+  "aggregation": "Mean success rate over equally weighted task variants",
+  "protocol": {
+    "seed": 42,
+    "settling_steps": 30,
+    "action_horizon": 32,
+    "replan_steps": 10,
+    "denoising_steps": 10,
+    "initial_states": "published states[0:50]",
+    "instruction": "Language from each BDDL file",
+    "max_steps": {
+      "Spatial": 220,
+      "Object": 280,
+      "Goal": 300,
+      "Long": 520
+    }
+  },
+  "benchmark_revision": "eafdb809426b13153aa1e4c42d6601844217dfec",
+  "dataset_revision": "c86fc3b8293185a6f373677018ff3e37f8391602"
+}

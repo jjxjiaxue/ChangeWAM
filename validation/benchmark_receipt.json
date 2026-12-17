@@ -1,0 +1,25 @@
+{
+  "checkpoint_id": "changewam-libero",
+  "cases": 10030,
+  "score_percent": 80.24723908674851,
+  "protocol": "H32/R10/denoise10/seed42/warmup30",
+  "scope": "Completed evaluation of the source checkpoint before model export",
+  "counts": {
+    "spatial": [
+      2137,
+      2402
+    ],
+    "object": [
+      2239,
+      2518
+    ],
+    "goal": [
+      1809,
+      2591
+    ],
+    "long": [
+      1846,
+      2519
+    ]
+  }
+}

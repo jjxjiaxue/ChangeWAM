@@ -1,0 +1,151 @@
+{
+  "tokenizer_max_len": 128,
+  "load_text_encoder": false,
+  "proprio_dim": 8,
+  "redirect_common_files": false,
+  "mot_checkpoint_mixed_attn": true,
+  "skip_dit_load_from_pretrain": false,
+  "video_dit_config": {
+    "has_image_input": false,
+    "patch_size": [
+      1,
+      2,
+      2
+    ],
+    "in_dim": 48,
+    "hidden_dim": 3072,
+    "ffn_dim": 14336,
+    "freq_dim": 256,
+    "text_dim": 4096,
+    "out_dim": 48,
+    "num_heads": 24,
+    "attn_head_dim": 128,
+    "num_layers": 30,
+    "eps": 1e-06,
+    "seperated_timestep": true,
+    "require_clip_embedding": false,
+    "require_vae_embedding": false,
+    "fuse_vae_embedding_in_latents": true,
+    "use_gradient_checkpointing": true,
+    "video_attention_mask_mode": "first_frame_causal",
+    "action_conditioned": false,
+    "action_dim": 7,
+    "action_group_causal_mask_mode": "group_diagonal"
+  },
+  "action_dit_config": {
+    "action_dim": 7,
+    "hidden_dim": 1024,
+    "ffn_dim": 4096,
+    "num_heads": 24,
+    "attn_head_dim": 128,
+    "num_layers": 30,
+    "text_dim": 4096,
+    "freq_dim": 256,
+    "eps": 1e-06,
+    "use_gradient_checkpointing": true
+  },
+  "video_scheduler": {
+    "train_shift": 5.0,
+    "infer_shift": 5.0,
+    "num_train_timesteps": 1000
+  },
+  "action_scheduler": {
+    "train_shift": 5.0,
+    "infer_shift": 5.0,
+    "num_train_timesteps": 1000
+  },
+  "loss": {
+    "lambda_action": 1.0
+  },
+  "traceanything": {
+    "enabled": true,
+    "camera_order": [
+      "image",
+      "wrist_image"
+    ],
+    "camera_sizes": {
+      "cam_high": [
+        256,
+        320
+      ],
+      "cam_left_wrist": [
+        128,
+        160
+      ],
+      "cam_right_wrist": [
+        128,
+        160
+      ],
+      "image": [
+        224,
+        224
+      ],
+      "wrist_image": [
+        224,
+        224
+      ]
+    },
+    "spatial_layout": "horizontal",
+    "align_to_video_patch": true,
+    "max_frames": null,
+    "align_layer": 20,
+    "alignment_target_dim": 2048,
+    "loss_weight": 0.01,
+    "enable_dest_loss": true,
+    "enable_motion_loss": true,
+    "dest_loss_weight": 1.0,
+    "motion_loss_weight": 0.5
+  },
+  "native_delta": {
+    "grid": [
+      7,
+      14
+    ],
+    "video_steps": 2,
+    "depth_steps": 8,
+    "depth_patch": 4,
+    "view": [
+      0,
+      7,
+      0,
+      7
+    ],
+    "source_layer": 20,
+    "video_weight": 0.5,
+    "depth_weight": 0.1,
+    "teachers": {
+      "pi3x": {
+        "dim": 2048,
+        "weight": 0.1
+      }
+    }
+  },
+  "trajectory_aux": {
+    "pose_weight": 0.1,
+    "sigma": 1.0,
+    "pose_contract": "52a70f09a7766107b90da149438e5246d2bcc221a27d817a3868b228f06cc234"
+  },
+  "action_aux": {
+    "weight": 0.1,
+    "horizon": 32,
+    "action_dim": 7,
+    "init_seed": 42,
+    "target": "normalized_clean_action",
+    "readout": "mean_ln_linear"
+  },
+  "reciprocal_effect": {
+    "pose_weight": 0.08,
+    "gripper_weight": 0.02,
+    "alignment_weight": 0.02,
+    "effect_width": 256,
+    "effect_heads": 4,
+    "world_pose_contract": "7c583d3c5b2fd06df27887f626e92be331b3966261c01b34c77aba6b7ece11b6",
+    "geometry_contract": "35112dc2f2d2848539fa35a72cb6fd745cac960d89c42553fb527d2a50915c6e",
+    "bridge_layers": 12,
+    "video_max_gate": 0.2,
+    "action_max_gate": 0.1,
+    "bridge_gradient_scale": 0.1,
+    "seed": 42,
+    "visual_source_readout": "cwf_independent_detach_zero"
+  }
+}

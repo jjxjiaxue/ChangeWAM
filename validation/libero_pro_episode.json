@@ -1,0 +1,22 @@
+{
+  "category": "object",
+  "suite": "libero_spatial",
+  "task_id": 0,
+  "trial": 0,
+  "episodes": 1,
+  "identity": {
+    "checkpoint_id": "changewam-libero",
+    "protocol": "H32/R10/denoise10/seed42/warmup30",
+    "benchmark": "LIBERO-Pro",
+    "limits": {
+      "libero_spatial": 220,
+      "libero_object": 280,
+      "libero_goal": 300,
+      "libero_10": 520
+    }
+  },
+  "complete": true,
+  "successes": 1,
+  "steps": 75,
+  "scope": "Single LIBERO-Pro simulator rollout with the exported weights and the evaluation script in this repository."
+}

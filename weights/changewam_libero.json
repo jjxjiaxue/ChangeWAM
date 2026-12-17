@@ -1,0 +1,12 @@
+{
+  "file": "changewam_libero.safetensors",
+  "architecture": "changewam-cwf-libero-v1",
+  "bytes": 12107666997,
+  "tensors": 1727,
+  "components": {
+    "mot": 1717,
+    "proprio_encoder": 2,
+    "trace_proj": 4,
+    "align_repr_proj": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "all_tensors_identical": true,
+  "tensors": 1727,
+  "dtypes_preserved": true,
+  "learned_gates_preserved": true,
+  "missing_parameters_initialized": 0,
+  "optimizer_included": false
+}

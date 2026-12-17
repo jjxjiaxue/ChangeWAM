@@ -1,0 +1,19 @@
+{
+  "checkpoints": [
+    {
+      "id": "changewam-libero",
+      "repo_id": "jjxjiaxue/ChangeWAM-LIBERO",
+      "config": "configs/libero.json",
+      "path": "weights/changewam_libero.safetensors",
+      "metadata": "weights/changewam_libero.json",
+      "libero_plus": 80.24723908674851,
+      "libero_pro": 51.6,
+      "libero_pro_categories": [
+        "Object",
+        "Position",
+        "Semantic",
+        "Task"
+      ]
+    }
+  ]
+}

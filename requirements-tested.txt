@@ -1,0 +1,13 @@
+# Validated versions; install a CUDA-compatible PyTorch build first.
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+transformers==5.13.0
+safetensors==0.8.0
+einops==0.8.1
+omegaconf==2.3.0
+numpy==1.26.4
+Pillow==11.3.0
+ftfy==6.3.1
+regex==2025.11.3
+rich==14.2.0
+tqdm==4.66.5

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+weights/*
+!weights/changewam_libero.json
+outputs/
+*.pt
+*.safetensors
+.venv/
